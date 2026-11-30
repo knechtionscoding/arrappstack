@@ -159,7 +159,7 @@ services:
 
   unpackerr:
     <<: *hardened
-    image: golift/unpackerr:latest@sha256:95ed846fb79cc870c7d745acaebf7e49883a29c5625e4679f9a1aded6f283304
+    image: golift/unpackerr:latest@sha256:d4896bf1426ed8a0b5fbcc33e7280e90a110b0c3f83c06ab78b9b5d0c1f7a1a4
     container_name: unpackerr
     user: "1000:1000"
     cap_drop: [ALL]
