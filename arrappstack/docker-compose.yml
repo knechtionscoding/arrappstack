@@ -118,7 +118,7 @@ services:
 
   rclone-seedbox-pull:
     <<: *hardened
-    image: rclone/rclone:latest@sha256:2687085f718d3c628f7fdfb77c52a1d344332aed543110bb88088f2c70d43eb5
+    image: rclone/rclone:latest@sha256:62dae32d3bf7a5d665b6bdb184ae8a154f94a4ef3481de0172d9f25768166134
     container_name: rclone-seedbox-pull
     user: "1000:1000"
     cap_drop: [ALL]
