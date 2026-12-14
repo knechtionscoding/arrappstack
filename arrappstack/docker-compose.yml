@@ -80,7 +80,7 @@ services:
 
   radarr:
     <<: [*hardened, *lsio-caps]
-    image: lscr.io/linuxserver/radarr:latest@sha256:084b3b2ab1d0ef930660727259546a241f2bdf67c9ed085d54bf1486a6887c9b
+    image: lscr.io/linuxserver/radarr:latest@sha256:07d984c203ea7f124d7382cf8155b3a84737f2d7877447259c9d20b69702d994
     container_name: radarr
     environment: *lsio-env
     volumes:
