@@ -67,7 +67,7 @@ services:
 
   whisparr:
     <<: [*hardened, *lsio-caps]
-    image: ghcr.io/thespad/whisparr:latest@sha256:a74aaf3a9a149c92406088aa740edcf65839e271e22a27165bbc08c525b6012c
+    image: ghcr.io/thespad/whisparr:latest@sha256:730fb1b27b8a811a5a26a3658ab0c356781b4c200645e162c31d812519ccc483
     container_name: whisparr
     environment: *lsio-env
     volumes:
